@@ -1,0 +1,17 @@
+# Large files under examples/ (not committed to Git)
+# APA AnnData and PA annotation RDS are hosted on Zenodo:
+# https://doi.org/10.5281/zenodo.22734434
+examples/**/*.h5ad
+examples/**/*_anno_3utr.rds
+
+# Local / generated
+output/
+downstream_pasta/.Rproj.user/
+downstream_pasta/.Rhistory
+downstream_pasta/.RData
+downstream_pasta/data/*.rds
+downstream_pasta/output/
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
